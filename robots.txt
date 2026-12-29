@@ -2,4 +2,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://oyueo-mm.github.io/mju-3d-campus/sitemap.xml
 Sitemap: https://oyueo-mm.github.io/YachtLab/sitemap.xml

@@ -3,3 +3,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://oyueo-mm.github.io/YachtLab/sitemap.xml
+Sitemap: https://oyueo-mm.github.io/RummikubAI/sitemap.xml
